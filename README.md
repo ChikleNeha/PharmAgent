@@ -2,7 +2,7 @@
 
 **PharmAgent** is an agentic AI pharmacy automation system built for HackFusion 3 hackathon. It uses multi-agent orchestration to process prescriptions from messy dialogue or images, check compliance/inventory, and trigger notifications via email/webhooks. Transforms traditional pharmacy workflows into intelligent, autonomous operations using local LLMs.
 
-[ [ [ [
+
 
 ## 🚀 Features
 
